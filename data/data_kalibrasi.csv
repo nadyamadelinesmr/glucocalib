@@ -1,0 +1,22 @@
+No,Pengulangan,Tegangan (mV),Kadar Glukosa (mg/dL),Kategori Klinis
+1,Ulang 1,328,50,Hipoglikemia (Rendah)
+2,Ulang 2,332,50,Hipoglikemia (Rendah)
+3,Ulang 3,335,50,Hipoglikemia (Rendah)
+4,Ulang 1,365,75,Normal
+5,Ulang 2,369,75,Normal
+6,Ulang 3,371,75,Normal
+7,Ulang 1,405,100,Prediabetes
+8,Ulang 2,410,100,Prediabetes
+9,Ulang 3,408,100,Prediabetes
+10,Ulang 1,446,125,Prediabetes
+11,Ulang 2,442,125,Prediabetes
+12,Ulang 3,450,125,Prediabetes
+13,Ulang 1,482,150,Tinggi (Diabetes)
+14,Ulang 2,488,150,Tinggi (Diabetes)
+15,Ulang 3,485,150,Tinggi (Diabetes)
+16,Ulang 1,555,200,Tinggi (Diabetes)
+17,Ulang 2,562,200,Tinggi (Diabetes)
+18,Ulang 3,558,200,Tinggi (Diabetes)
+19,Ulang 1,628,250,Tinggi (Diabetes)
+20,Ulang 2,635,250,Tinggi (Diabetes)
+21,Ulang 3,630,250,Tinggi (Diabetes)
