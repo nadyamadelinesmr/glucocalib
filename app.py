@@ -98,8 +98,9 @@ st.markdown(
     /* Rumus */
     .formula {{
         background: white; border-left: 6px solid {TEAL};
-        border-radius: 10px; padding: 6px 18px; margin: 18px 0 6px 0;
+        border-radius: 10px; padding: 14px 20px; margin: 18px 0 6px 0;
         box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        font-size: 1.15rem; color: {NAVY};
     }}
 
     /* Tab */
@@ -126,7 +127,14 @@ st.markdown(
     [data-testid="stSidebar"] {{
         background: linear-gradient(180deg, #0B3C5D 0%, #0F6E7A 100%);
     }}
-    [data-testid="stSidebar"] * {{ color: #EAF7F8; }}
+    [data-testid="stSidebar"] h1, [data-testid="stSidebar"] h2,
+    [data-testid="stSidebar"] h3, [data-testid="stSidebar"] label,
+    [data-testid="stSidebar"] .stMarkdown p {{ color: #EAF7F8; }}
+    /* Kotak upload dan pesan info/error tetap berteks gelap agar terbaca */
+    [data-testid="stSidebar"] [data-testid="stFileUploader"] section,
+    [data-testid="stSidebar"] [data-testid="stFileUploader"] section *,
+    [data-testid="stSidebar"] [data-testid="stAlert"],
+    [data-testid="stSidebar"] [data-testid="stAlert"] * {{ color: {NAVY} !important; }}
     </style>
     """,
     unsafe_allow_html=True,
@@ -271,12 +279,11 @@ c4.markdown(kpi("k4", "Jumlah data", f"{model['n']}", "titik kalibrasi"),
             unsafe_allow_html=True)
 
 sign = "+" if model["intercept"] >= 0 else "-"
-st.markdown('<div class="formula">', unsafe_allow_html=True)
-st.latex(
-    rf"\text{{Glukosa}} = {model['slope']:.4f} \times \text{{Tegangan}} "
-    rf"{sign} {abs(model['intercept']):.2f}"
+st.markdown(
+    f'<div class="formula">Persamaan kalibrasi: <b>Glukosa = '
+    f'{model["slope"]:.4f} × Tegangan {sign} {abs(model["intercept"]):.2f}</b></div>',
+    unsafe_allow_html=True,
 )
-st.markdown("</div>", unsafe_allow_html=True)
 
 # ------------------------------------------------------------------
 # TAB
